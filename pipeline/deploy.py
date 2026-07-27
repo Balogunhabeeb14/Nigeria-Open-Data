@@ -104,6 +104,8 @@ def main() -> None:
 
     # serve() blocks — runs all scheduled flows in-process
     from prefect import serve
+import utils.transport
+import utils.session
     serve(*deployments)
 
 
